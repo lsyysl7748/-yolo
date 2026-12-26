@@ -1,0 +1,48 @@
+﻿from ultralytics import YOLO
+
+model = YOLO(r"D:\work\lsy\yolo11l.pt")
+
+model.train(
+    data=r"D:\work\lsy\tea_shoot\work\data_final_high.yaml",
+    epochs=300,
+    batch=16,
+    imgsz=640,
+    device=2,
+    workers=0,
+    project=r"D:\work\lsy\tea_shoot\runs",
+    name="teacher_yolo11l_300ep_gpu2",
+    exist_ok=False,
+    seed=0,
+    deterministic=True,
+    rect=False,
+    cache="ram",
+    pretrained=True,
+    optimizer="SGD",
+    lr0=0.01,
+    lrf=0.01,
+    momentum=0.937,
+    weight_decay=0.0005,
+    warmup_epochs=3.0,
+    cos_lr=True,
+    close_mosaic=10,
+    hsv_h=0.015,
+    hsv_s=0.7,
+    hsv_v=0.4,
+    translate=0.1,
+    scale=0.5,
+    flipud=0.0,
+    fliplr=0.5,
+    mosaic=1.0,
+    mixup=0.0,
+    copy_paste=0.0,
+    auto_augment="randaugment",
+    erasing=0.4,
+    amp=True,
+    val=True,
+    plots=False,
+    patience=150,
+    save_period=10,
+    verbose=True,
+)
+
+print("TEACHER_TRAIN_DONE")

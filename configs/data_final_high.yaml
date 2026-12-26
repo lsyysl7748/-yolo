@@ -1,0 +1,6 @@
+path: D:/work/lsy/tea_shoot/datasets_final_high
+train: D:/work/lsy/tea_shoot/datasets_final_high/train.txt
+val: D:/work/lsy/tea_shoot/datasets_final_high/val.txt
+test: D:/work/lsy/tea_shoot/datasets_final_high/test.txt
+names:
+  0: shoot

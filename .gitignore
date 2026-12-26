@@ -1,0 +1,19 @@
+# datasets and model artifacts
+datasets/
+datasets_final_high/
+runs/
+*.pt
+*.onnx
+*.engine
+*.zip
+
+# generated data / predictions
+prelabel_preds/
+preds_tiles.json
+*.log
+
+# python / IDE
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
